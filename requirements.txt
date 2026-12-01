@@ -1,0 +1,10 @@
+chromadb
+sentence-transformers
+pypdf
+langchain-groq
+python-dotenv
+pydantic
+pytest
+langchain-core
+langgraph
+
