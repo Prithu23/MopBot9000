@@ -41,6 +41,7 @@ def doc_date_for(path: Path) -> str:
     except KeyError:
         raise ValueError(f"No doc_date for {path.name}. Add it to DOC_DATES.") from None
 
+
 # Matches the repeated header line, e.g. "Zephyr S3 User Manual - ZM-S3-2024-01 Page 3"
 HEADER_RE = re.compile(r"^.*\bPage \d+\s*$")
 
@@ -69,63 +70,6 @@ def load_pdf(path) -> list[Chunk]:
         ))
     return chunks
 
-def _slug(heading: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", heading.lower()).strip("-")
-
-
-def load_markdown(path) -> list[Chunk]:
-    """One chunk per `##` section. Text before the first `##` (title, dates) is its own chunk."""
-    path = Path(path)
-    raw = path.read_text(encoding="utf-8")
-    date = doc_date_for(path)
-
-    parts = re.split(r"^## ", raw, flags=re.M)     # parts[0] is the preamble
-    title_match = re.match(r"#\s+(.+)", parts[0])
-    title = title_match.group(1).strip() if title_match else path.stem
-
-    sections = [(title, parts[0].strip())]
-    for part in parts[1:]:
-        heading, _, body = part.partition("\n")
-        sections.append((heading.strip(), f"{heading.strip()}\n{body.strip()}"))
-
-    chunks, seen = [], Counter()
-    for heading, body in sections:
-        if not body:
-            continue
-        slug = _slug(heading)
-        seen[slug] += 1
-        if seen[slug] > 1:                          # keep chunk_ids unique
-            slug = f"{slug}-{seen[slug]}"
-        text = body if body.startswith("# ") else f"{title}\n\n{body}"
-        chunks.append(Chunk(
-            chunk_id=f"{path.name}#{slug}",
-            text=text,
-            source=path.name,
-            doc_date=date,
-            section=heading,
-        ))
-    return chunks
-
-
-def load_all(data_dir="data") -> list[Chunk]:
-    data_dir = Path(data_dir)
-    chunks = []
-    for path in sorted(data_dir.iterdir()):
-        if path.suffix == ".pdf":
-            chunks += load_pdf(path)
-        elif path.suffix == ".md":
-            chunks += load_markdown(path)
-    ids = [c.chunk_id for c in chunks]
-    dupes = [i for i, n in Counter(ids).items() if n > 1]
-    assert not dupes, f"duplicate chunk_ids: {dupes}"
-    return chunks
-
-
-if __name__ == "__main__":
-    for c in load_all():
-        print(f"--- {c.chunk_id}  {c.metadata()}")
-        print(c.text[:300].replace("\n", " | "))
-        print()
 
 def slugify(text: str) -> str:
     """'2. Revised battery coverage' -> '2-revised-battery-coverage'"""
@@ -163,6 +107,8 @@ def load_markdown(path) -> list[Chunk]:
             section=heading,
         ))
     return chunks
+
+
 LOADERS = {".pdf": load_pdf, ".md": load_markdown}
 
 

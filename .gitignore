@@ -13,3 +13,5 @@ chroma_db/
 
 # Test cache
 .pytest_cache/
+# Package build metadata
+*.egg-info/
