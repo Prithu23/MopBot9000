@@ -38,46 +38,8 @@ def get_collection():
     return get_client().get_or_create_collection(
         COLLECTION, metadata={"hnsw:space": "cosine"}
     )
-"""Chroma vector index over the document chunks, plus retrieve()."""
-
-from dataclasses import dataclass
-from functools import lru_cache
-from pathlib import Path
-
-import chromadb
-from chromadb.config import Settings
-from sentence_transformers import SentenceTransformer
-
-from mopbot.rag.loader import load_documents
-
-EMBED_MODEL = "BAAI/bge-small-en-v1.5"
-# bge expects this prefix on queries only, never on documents.
-QUERY_PREFIX = "Represent this sentence for searching relevant passages: "
-COLLECTION = "zephyr_docs"
-
-# index.py -> rag -> mopbot -> src -> project root
-PROJECT_ROOT = Path(__file__).resolve().parents[3]
-CHROMA_DIR = PROJECT_ROOT / "chroma_db"
 
 
-@lru_cache(maxsize=1)
-def get_embedder() -> SentenceTransformer:
-    """Load the embedding model once (downloads ~130 MB on first use)."""
-    return SentenceTransformer(EMBED_MODEL)
-
-
-def get_client():
-    return chromadb.PersistentClient(
-        path=str(CHROMA_DIR),
-        settings=Settings(anonymized_telemetry=False),
-    )
-
-
-def get_collection():
-    # cosine distance: compares direction of vectors, the standard for text embeddings
-    return get_client().get_or_create_collection(
-        COLLECTION, metadata={"hnsw:space": "cosine"}
-    )
 def build_index(data_dir=PROJECT_ROOT / "data") -> int:
     """(Re)build the index from scratch. Returns the number of chunks indexed."""
     chunks = load_documents(data_dir)
@@ -99,6 +61,8 @@ def build_index(data_dir=PROJECT_ROOT / "data") -> int:
         embeddings=embeddings.tolist(),
     )
     return len(chunks)
+
+
 @dataclass
 class RetrievedChunk:
     chunk_id: str
@@ -143,6 +107,8 @@ def retrieve(query: str, k: int = 5) -> list[RetrievedChunk]:
             section=meta.get("section"),
         ))
     return results
+
+
 if __name__ == "__main__":
     print("Indexed", build_index(), "chunks")
     for q in [
