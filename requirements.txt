@@ -8,3 +8,5 @@ pytest
 langchain-core
 langgraph
 
+streamlit
+langgraph-checkpoint-sqlite

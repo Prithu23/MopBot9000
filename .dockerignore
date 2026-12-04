@@ -1,0 +1,12 @@
+.env
+.git
+.venv
+venv
+chroma_db
+storage
+__pycache__
+*.pyc
+*.egg-info
+.pytest_cache
+docs
+tests

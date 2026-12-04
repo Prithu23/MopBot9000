@@ -1,0 +1,14 @@
+services:
+  mopbot:
+    build: .
+    image: mopbot9000
+    container_name: mopbot9000
+    env_file: .env               # GROQ_API_KEY (never baked into the image)
+    ports:
+      - "${MOPBOT_PORT:-8501}:8501"
+    volumes:
+      - mopbot-storage:/app/storage   # tickets and LangGraph checkpoints survive restarts
+    restart: unless-stopped
+
+volumes:
+  mopbot-storage:

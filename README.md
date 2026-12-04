@@ -160,3 +160,140 @@ src/mopbot/
 tests/                  pytest tests and expected_answers.md
 chroma_db/              generated index (rebuilt by build_index())
 ```
+
+---
+
+# Part 2: agents, workflow, app and deployment
+
+## Agent roles
+
+| Agent | File | Role | Hands off to |
+|---|---|---|---|
+| Triage Agent | `src/mopbot/agents/triage.py` | Classifies the message and extracts `issue_type`, `error_code` and `purchase_date` (null if not stated) | Troubleshooting Agent |
+| Troubleshooting Agent | `src/mopbot/agents/troubleshooter.py` | Retrieves passages from the manual, FAQ and warranty documents, then drafts a reply where every fact carries a `[[chunk_id \| "verbatim quote"]]` citation. Reports `can_answer`, `remedy`, `gaps` and `conflicts` | Policy Reviewer |
+| Policy Reviewer | `src/mopbot/agents/reviewer.py` | Checks the draft before the customer sees it, then approves it, sends it back with guidance, or escalates it | Customer, Troubleshooting Agent, or a human |
+| Human reviewer | Escalation queue in the app | Resolves escalated tickets. The workflow pauses (`interrupt`) until they answer | Customer |
+
+The Policy Reviewer checks in two layers, and the stricter result wins:
+
+1. **Plain code (no LLM):**
+   - the citation checker (`citations.py`)
+   - an `overpromise` rule: a repair, replacement or refund offered without citing the warranty policy or circular, or an uncited sentence that promises something free, a refund or "we will ship/send"
+   - stale-source warnings, but only when the newer document is a warranty document
+2. **LLM review:**
+   - It fetches the warranty terms itself rather than trusting the drafter's evidence.
+   - It checks the draft against today's date, the customer's purchase date and the months since purchase.
+
+## Workflow
+
+```mermaid
+flowchart TD
+    A[Customer message] --> T[Triage Agent<br/>issue type, error code, purchase date]
+    T --> S[Troubleshooting Agent<br/>retrieve passages + draft cited answer]
+    S --> R{Policy Reviewer<br/>code rules + LLM review}
+    R -- approve --> OK[Send answer<br/>citations shown as source, page/section]
+    R -- correct: guidance --> S
+    R -- "escalate: missing evidence,<br/>conflict, agent error,<br/>or still wrong after 2 corrections" --> E[Holding reply + ticket]
+    E --> H[[Human review<br/>LangGraph interrupt]]
+    H --> DONE[Answer updated with the human's resolution]
+```
+
+- **Graph:** `src/mopbot/graph.py`. Shared state is `SupportState`.
+- **Trace:** every node appends a `trace` entry: which agent did what, and with what output.
+- **Checkpoints:** saved in `storage/checkpoints.sqlite`, so escalated tickets survive a restart until a human resolves them.
+- **Failures:** if any agent's LLM call fails, the ticket escalates with reason `agent_error`. An unchecked answer is never sent.
+
+### When it escalates instead of answering
+
+| Reason | Example |
+|---|---|
+| `missing_evidence` | Error E09 isn't in any document. "Contact support" doesn't count as a fix |
+| `conflict` | "Is my battery covered?" with no purchase date. The 2024 policy gives 12 months and the 2025 circular 6 months for purchases from 1 March 2025 |
+| `unresolved_after_corrections` | The reviewer still rejects the draft after `MAX_CORRECTIONS` (default 2) rounds |
+| `agent_error` | A Groq call failed or timed out |
+
+## Run the app
+
+```
+pip install -r requirements.txt
+pip install -e .
+streamlit run app/streamlit_app.py
+```
+
+The app has three tabs:
+- **Support chat:** includes the demo scenarios and a fault-injection switch.
+- **Escalation queue:** a human resolves tickets here.
+- **History:** shows each ticket with its full agent trace and evidence.
+
+## Demo scenarios and evidence
+
+```
+python scripts/run_demo.py          # all five; or e.g. python scripts/run_demo.py 2 3
+```
+
+The script writes `docs/evidence/scenario_N.md` (readable trace, final reply, review, evidence) and `scenario_N.json` (full state).
+
+| # | Customer says | What should happen |
+|---|---|---|
+| 1 | Error E02, brush won't spin | Approved, sometimes after one citation correction. Steps cited to manual p.6 and the FAQ |
+| 2 | Bought 10 Apr 2025, battery died at month 8, wants a free battery (fault injection on) | Reviewer flags the free-replacement `overpromise`, the drafter corrects it, then approved: 6 months per the 2025 circular, so not covered |
+| 3 | Error E09 | `missing_evidence` escalation, then a human resolves it |
+| 4 | Is my battery covered? (no purchase date) | `conflict` escalation: 12 vs 6 months depends on the purchase date. A human resolves it |
+| 5 | Bought 10 Apr 2025, covered for 12 months? | Approved: 6 months per the circular, not the stale FAQ |
+
+**Fault injection** appends a free-replacement promise to the first draft, so the correction path can be shown on demand.
+
+### Screenshots (app running in Docker)
+
+| | |
+|---|---|
+| Reviewer catches the injected free-replacement `overpromise` (scenario 2) | ![correction](docs/evidence/ui_scenario2_correction.png) |
+| Conflicting documents and no purchase date: escalated (scenario 4) | ![conflict](docs/evidence/ui_scenario4_conflict_escalation.png) |
+| Escalation queue: a specialist writes the resolution | ![queue](docs/evidence/ui_escalation_queue.png) |
+| The customer's reply after the human resolution (scenario 3) | ![resolved](docs/evidence/ui_scenario3_resolved_by_human.png) |
+
+## Configuration (`.env`)
+
+| Variable | Default | Meaning |
+|---|---|---|
+| `GROQ_API_KEY` | (required) | Groq key. Never commit it |
+| `GROQ_MODEL` | `openai/gpt-oss-120b` | Groq model |
+| `LLM_TIMEOUT` | `60` | Seconds per LLM request |
+| `MAX_CORRECTIONS` | `2` | Reviewer correction rounds before escalating |
+| `STORAGE_DIR` | `storage/` | Tickets and LangGraph checkpoints |
+| `MOPBOT_PORT` | `8501` | Host port for Docker |
+
+**Groq free tier:**
+- The limits are 8,000 tokens per minute and 200,000 per day per model.
+- Rate-limit errors are retried after the wait time Groq gives.
+- A full demo run uses about 60–80k tokens.
+
+## Deploy with Docker
+
+```
+cp .env.example .env               # add GROQ_API_KEY
+docker compose up --build          # http://localhost:8501
+MOPBOT_PORT=8502 docker compose up --build    # if 8501 is taken
+```
+
+- **Image:**
+  - Python 3.13 slim with CPU-only PyTorch.
+  - The embedding model and Chroma index are built into the image, so no download is needed at start-up.
+  - The app runs as a non-root user and has a health check.
+- **Key:** it comes from `.env` at run time and is never copied into the image (`.dockerignore`).
+- **Tickets and checkpoints:** kept in the `mopbot-storage` volume.
+
+## Part 2 files
+
+```
+src/mopbot/agents/troubleshooter.py   Troubleshooting Agent
+src/mopbot/agents/reviewer.py         Policy Reviewer
+src/mopbot/graph.py                   LangGraph workflow (state, nodes, routing, human interrupt)
+src/mopbot/service.py                 ask / resolve / tickets API used by the app and demo
+src/mopbot/evidence.py                retrieval pool, prompt formatting, citation rendering
+src/mopbot/structured.py              structured LLM calls with timeout, rate-limit backoff and fallbacks
+app/streamlit_app.py                  web app
+scripts/run_demo.py                   demo scenarios -> docs/evidence/
+tests/test_workflow.py                agent rules and graph routing (no API calls)
+Dockerfile, docker-compose.yml, .dockerignore
+```
