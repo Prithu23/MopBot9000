@@ -31,7 +31,19 @@ cp .env.example .env      # add your GROQ_API_KEY
 streamlit run app/streamlit_app.py
 ```
 
-## Run with Docker
+## Configuration
+
+Settings go in `.env`. Never commit this file.
+
+| Variable | Default | Meaning |
+|---|---|---|
+| `GROQ_API_KEY` | required | Groq API key |
+| `GROQ_MODEL` | `openai/gpt-oss-120b` | LLM model |
+| `MAX_CORRECTIONS` | `2` | Reviewer correction rounds before escalating to a human |
+| `LLM_TIMEOUT` | `60` | Seconds per LLM call |
+| `MOPBOT_PORT` | `8501` | Port for Docker |
+
+## Deployment (Docker)
 
 ```
 cp .env.example .env      # add your GROQ_API_KEY
@@ -39,6 +51,10 @@ docker compose up --build
 ```
 
 Then open http://localhost:8501.
+
+- The embedding model and the document index are built into the image.
+- The API key is read from `.env` at run time and is never stored in the image.
+- Tickets waiting for a human are kept in a Docker volume, so they survive restarts.
 
 ## Demo
 
