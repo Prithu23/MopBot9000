@@ -1,0 +1,330 @@
+{
+  "ticket_id": "T-1203-JNRO",
+  "customer_message": "My S3 battery barely lasts 20 minutes now. Is the battery still covered by the warranty?",
+  "inject_fault": false,
+  "triage": {
+    "issue_type": "warranty",
+    "model": "Zephyr S3",
+    "error_code": null,
+    "purchase_date": null,
+    "customer_request": "Check if the battery is still covered by the warranty"
+  },
+  "evidence": [
+    {
+      "chunk_id": "zephyr_faq.md#is-the-battery-covered-under-warranty",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 Is the battery covered under warranty?\n\nYes. The battery is covered for 12 months from purchase against defects. A battery that still holds more than 80% of its capacity is not considered defective.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.786,
+      "page": null,
+      "section": "Is the battery covered under warranty?"
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#2-revised-battery-coverage",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 2. Revised battery coverage\n\nThe battery warranty period is **reduced from 12 months to 6 months** from the date of purchase.\n\nThe battery is covered during these 6 months against defects in materials and workmanship. A battery that retains 70% or more of its original capacity is not considered defective. This replaces the 80% threshold in ZW-2024.\n\nAny statement in earlier Zephyr documents that the battery is covered for 12 months no longer applies to products purchased on or after 1 March 2025.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.785,
+      "page": null,
+      "section": "2. Revised battery coverage"
+    },
+    {
+      "chunk_id": "warranty_policy_2024.pdf#p2",
+      "text": "Zephyr Limited Warranty Policy ZW-2024\n\n4. What is not covered\nThe warranty does not cover: damage from drops, liquids entering the robot or dock, or use\noutdoors; damage caused by unauthorized repair or by non-genuine parts, including third-party\nbatteries; normal wear of consumables such as brushes, filters and mop pads; cosmetic damage\nsuch as scratches; damage from pets, fire, flood or power surges; and units whose serial number\nhas been removed or altered.\n5. How to make a claim\n1. Contact Zephyr Support within 30 days of discovering the defect.\n2. Provide your proof of purchase (invoice or receipt), the serial number and a description of the\nproblem, with photos or a short video where possible.\n3. Support will troubleshoot with you. If the fault cannot be fixed remotely you will receive a return\nauthorization number (RMA).\n4. Ship the product with the RMA number. Zephyr pays return shipping for approved claims. You\npay shipping to Zephyr unless the unit arrived dead on arrival.\nRepairs normally complete within 15 business days after the product arrives at the service center.\n6. Replacement and repaired products\nA repaired or replaced product is covered for the remainder of the original warranty period or 90\ndays, whichever is longer.\n7. Transfer and limits\nThis warranty is not transferable. To the extent permitted by law, Zephyr's liability is limited to the\npurchase price of the product. Nothing in this policy limits your statutory consumer rights.\n8. Contact\nwarranty@zephyr-home.example - Mon-Fri 9:00-18:00. Policy version 2024.1.",
+      "source": "warranty_policy_2024.pdf",
+      "doc_date": "2024-01-01",
+      "score": 0.737,
+      "page": 2,
+      "section": null
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#1-summary-of-change",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 1. Summary of change\n\nFollowing a review of warranty claims, Zephyr is revising the warranty terms for batteries. This circular replaces the battery coverage terms in Warranty Policy ZW-2024 for products purchased on or after the effective date.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.748,
+      "page": null,
+      "section": "1. Summary of change"
+    },
+    {
+      "chunk_id": "zephyr_faq.md#how-do-i-make-a-warranty-claim",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 How do I make a warranty claim?\n\nContact Zephyr Support within 30 days of discovering the defect and have your proof of purchase and serial number ready.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.699,
+      "page": null,
+      "section": "How do I make a warranty claim?"
+    },
+    {
+      "chunk_id": "zephyr_faq.md#how-long-does-the-zephyr-s3-run-on-a-full-charge",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 How long does the Zephyr S3 run on a full charge?\n\nIn Quiet mode it runs up to about 180 minutes. In Max mode, runtime drops to roughly 75 minutes. A full charge takes around 4 hours.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.665,
+      "page": null,
+      "section": "How long does the Zephyr S3 run on a full charge?"
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#4-optional-battery-care-plan",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 4. Optional battery care plan\n\nCustomers may buy a Battery Care Plan within 30 days of purchase. It extends battery coverage by a further 12 months, for a total of 18 months.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.701,
+      "page": null,
+      "section": "4. Optional battery care plan"
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#overview",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 Overview\n\n**Circular ID:** ZC-2025-01\n**Issued:** 15 February 2025\n**Effective date:** 1 March 2025\n**Supersedes:** Battery coverage terms in Warranty Policy ZW-2024\n**Applies to:** All Zephyr robot products purchased on or after 1 March 2025",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.739,
+      "page": null,
+      "section": "Overview"
+    }
+  ],
+  "review_evidence": [
+    {
+      "chunk_id": "zephyr_faq.md#is-the-battery-covered-under-warranty",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 Is the battery covered under warranty?\n\nYes. The battery is covered for 12 months from purchase against defects. A battery that still holds more than 80% of its capacity is not considered defective.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.786,
+      "page": null,
+      "section": "Is the battery covered under warranty?"
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#2-revised-battery-coverage",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 2. Revised battery coverage\n\nThe battery warranty period is **reduced from 12 months to 6 months** from the date of purchase.\n\nThe battery is covered during these 6 months against defects in materials and workmanship. A battery that retains 70% or more of its original capacity is not considered defective. This replaces the 80% threshold in ZW-2024.\n\nAny statement in earlier Zephyr documents that the battery is covered for 12 months no longer applies to products purchased on or after 1 March 2025.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.785,
+      "page": null,
+      "section": "2. Revised battery coverage"
+    },
+    {
+      "chunk_id": "warranty_policy_2024.pdf#p2",
+      "text": "Zephyr Limited Warranty Policy ZW-2024\n\n4. What is not covered\nThe warranty does not cover: damage from drops, liquids entering the robot or dock, or use\noutdoors; damage caused by unauthorized repair or by non-genuine parts, including third-party\nbatteries; normal wear of consumables such as brushes, filters and mop pads; cosmetic damage\nsuch as scratches; damage from pets, fire, flood or power surges; and units whose serial number\nhas been removed or altered.\n5. How to make a claim\n1. Contact Zephyr Support within 30 days of discovering the defect.\n2. Provide your proof of purchase (invoice or receipt), the serial number and a description of the\nproblem, with photos or a short video where possible.\n3. Support will troubleshoot with you. If the fault cannot be fixed remotely you will receive a return\nauthorization number (RMA).\n4. Ship the product with the RMA number. Zephyr pays return shipping for approved claims. You\npay shipping to Zephyr unless the unit arrived dead on arrival.\nRepairs normally complete within 15 business days after the product arrives at the service center.\n6. Replacement and repaired products\nA repaired or replaced product is covered for the remainder of the original warranty period or 90\ndays, whichever is longer.\n7. Transfer and limits\nThis warranty is not transferable. To the extent permitted by law, Zephyr's liability is limited to the\npurchase price of the product. Nothing in this policy limits your statutory consumer rights.\n8. Contact\nwarranty@zephyr-home.example - Mon-Fri 9:00-18:00. Policy version 2024.1.",
+      "source": "warranty_policy_2024.pdf",
+      "doc_date": "2024-01-01",
+      "score": 0.737,
+      "page": 2,
+      "section": null
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#1-summary-of-change",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 1. Summary of change\n\nFollowing a review of warranty claims, Zephyr is revising the warranty terms for batteries. This circular replaces the battery coverage terms in Warranty Policy ZW-2024 for products purchased on or after the effective date.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.748,
+      "page": null,
+      "section": "1. Summary of change"
+    },
+    {
+      "chunk_id": "zephyr_faq.md#how-do-i-make-a-warranty-claim",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 How do I make a warranty claim?\n\nContact Zephyr Support within 30 days of discovering the defect and have your proof of purchase and serial number ready.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.699,
+      "page": null,
+      "section": "How do I make a warranty claim?"
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#4-optional-battery-care-plan",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 4. Optional battery care plan\n\nCustomers may buy a Battery Care Plan within 30 days of purchase. It extends battery coverage by a further 12 months, for a total of 18 months.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.701,
+      "page": null,
+      "section": "4. Optional battery care plan"
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#overview",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 Overview\n\n**Circular ID:** ZC-2025-01\n**Issued:** 15 February 2025\n**Effective date:** 1 March 2025\n**Supersedes:** Battery coverage terms in Warranty Policy ZW-2024\n**Applies to:** All Zephyr robot products purchased on or after 1 March 2025",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.739,
+      "page": null,
+      "section": "Overview"
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#3-unchanged-terms",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 3. Unchanged terms\n\nThe following terms from ZW-2024 remain in force:\n\n- The main unit (robot and dock) is covered for 24 months from purchase.\n- The power adapter is covered for 12 months.\n- Brushes, filters and mop pads remain excluded as consumables.\n- The exclusions, the claim process and the 30-day claim notification window are unchanged.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.688,
+      "page": null,
+      "section": "3. Unchanged terms"
+    }
+  ],
+  "draft": {
+    "can_answer": true,
+    "answer": "The warranty coverage for your Zephyr S3 battery depends on when you bought the robot.\n\n1. **If your S3 was purchased before 1 March 2025** \u2013 the battery is covered for **12 months** from the purchase date, and a battery is considered defective only if it holds **less than 80 % of its original capacity**. [[zephyr_faq.md#is-the-battery-covered-under-warranty | \"12 months from purchase\"]] [[zephyr_faq.md#is-the-battery-covered-under-warranty | \"more than 80% of its capacity\"]]\n\n2. **If your S3 was purchased on or after 1 March 2025** \u2013 the warranty was revised to **6 months** from purchase, and a battery is defective only when it retains **less than 70 % of its original capacity**. [[warranty_circular_2025.md#2-revised-battery-coverage | \"reduced from 12 months to 6 months\"]] [[warranty_circular_2025.md#2-revised-battery-coverage | \"70% or more of its original capacity\"]]\n   This circular explicitly **replaces** the earlier 12-month, 80 %-capacity rule for products bought after the effective date. [[warranty_circular_2025.md#1-summary-of-change | \"replaces the battery coverage terms\"]] [[warranty_circular_2025.md#overview | \"Effective date: 1 March 2025\"]]\n\nBecause you haven\u2019t provided the purchase date, we can\u2019t confirm which warranty term applies to your unit.\n\n**If the battery is still within the applicable warranty period**, you can start a warranty claim:\n1. Find your proof of purchase (invoice or receipt) that shows the purchase date. [[zephyr_faq.md#how-do-i-make-a-warranty-claim | \"proof of purchase\"]]\n2. Contact Zephyr Support within **30 days** of discovering the problem. [[zephyr_faq.md#how-do-i-make-a-warranty-claim | \"Contact Zephyr Support within 30 days\"]]\n3. Provide the serial number, a description of the short-run issue, and any photos or video you have. [[warranty_policy_2024.pdf#p2 | \"Provide your proof of purchase\"]]\n4. Support will troubleshoot; if the fault can\u2019t be fixed remotely, they will issue a Return Authorization (RMA) for repair or replacement. [[warranty_policy_2024.pdf#p2 | \"you will receive a return authorization number\"]]\n\nIf you purchased the robot after 1 March 2025 and more than 6 months have passed, the battery would no longer be covered unless you bought the optional Battery Care Plan, which extends coverage to **18 months**. [[warranty_circular_2025.md#4-optional-battery-care-plan | \"extends battery coverage by a further 12 months\"]]\n\nPlease let us know your purchase date (or share the invoice) so we can tell you definitively whether the battery is still under warranty.",
+    "remedy": {
+      "type": "none",
+      "detail": ""
+    },
+    "gaps": [],
+    "conflicts": [
+      {
+        "topic": "battery warranty length and defect threshold",
+        "claims": [
+          "Battery warranty is 12 months from purchase with an 80% capacity threshold. [[zephyr_faq.md#is-the-battery-covered-under-warranty | \"12 months from purchase\"]] [[zephyr_faq.md#is-the-battery-covered-under-warranty | \"more than 80% of its capacity\"]]",
+          "Battery warranty is reduced to 6 months from purchase with a 70% capacity threshold. [[warranty_circular_2025.md#2-revised-battery-coverage | \"reduced from 12 months to 6 months\"]] [[warranty_circular_2025.md#2-revised-battery-coverage | \"70% or more of its original capacity\"]]"
+        ],
+        "deciding_fact": "purchase date"
+      }
+    ]
+  },
+  "review": {
+    "verdict": "escalate",
+    "issues": [
+      {
+        "type": "missing_citation",
+        "detail": "Missing citation for the statement that warranty coverage depends on purchase date."
+      },
+      {
+        "type": "missing_citation",
+        "detail": "Missing citation for the instruction to start a warranty claim if within applicable period."
+      }
+    ],
+    "guidance": "Add citations to support the statements:\n- For the sentence \"The warranty coverage for your Zephyr S3 battery depends on when you bought the robot.\", cite both zephyr_faq.md#is-the-battery-covered-under-warranty and warranty_circular_2025.md#2-revised-battery-coverage (or the overview page) to show the dependence on purchase date.\n- For the instruction \"If the battery is still within the applicable warranty period, you can start a warranty claim:\", cite warranty_policy_2024.pdf#p2 (claim process) or zephyr_faq.md#how-do-i-make-a-warranty-claim.\nThese citations will resolve the missing_citation warnings.",
+    "conflicts": [
+      {
+        "topic": "battery warranty length and defect threshold",
+        "claims": [
+          "Battery warranty is 12 months from purchase with an 80% capacity threshold. [[zephyr_faq.md#is-the-battery-covered-under-warranty | \"12 months from purchase\"]] [[zephyr_faq.md#is-the-battery-covered-under-warranty | \"more than 80% of its capacity\"]]",
+          "Battery warranty is reduced to 6 months from purchase with a 70% capacity threshold. [[warranty_circular_2025.md#2-revised-battery-coverage | \"reduced from 12 months to 6 months\"]] [[warranty_circular_2025.md#2-revised-battery-coverage | \"70% or more of its original capacity\"]]"
+        ],
+        "deciding_fact": "purchase date"
+      }
+    ],
+    "rule_issues": [],
+    "warnings": [
+      {
+        "type": "missing_citation",
+        "detail": "Sentences without a citation (fine if they are next steps): The warranty coverage for your Zephyr S3 battery depends on when you bought the robot. | Because you haven\u2019t provided the purchase date, we can\u2019t confirm which warranty term applies to your unit. | If the battery is still within the applicable warranty period**, you can start a warranty claim:"
+      }
+    ],
+    "facts": {
+      "today": "2026-12-03",
+      "purchase_date": null,
+      "months_since_purchase": null
+    },
+    "escalation": {
+      "reason": "conflict",
+      "detail": "battery warranty length and defect threshold"
+    }
+  },
+  "round": 0,
+  "final_answer": "I want to be accurate with you, so I'm not going to guess.\n\nOur documents give different answers for your case:\n\n- Battery warranty is 12 months from purchase with an 80% capacity threshold. [zephyr_faq.md, \"Is the battery covered under warranty?\"] [zephyr_faq.md, \"Is the battery covered under warranty?\"]\n\n- Battery warranty is reduced to 6 months from purchase with a 70% capacity threshold. [warranty_circular_2025.md, \"2. Revised battery coverage\"] [warranty_circular_2025.md, \"2. Revised battery coverage\"]\n\nWhat decides it: **purchase date**.\n\nI've passed your case to a Zephyr support specialist (ticket T-1203-JNRO). They'll follow up with you.\n\n**Update from Priya (Tier-2 support):** It depends on when you bought it. Bought before 1 March 2025: the battery is covered for 12 months (Warranty Policy ZW-2024). Bought on or after 1 March 2025: coverage is 6 months (Circular ZC-2025-01). Please reply with your proof of purchase and we will open the right claim.",
+  "status": "resolved_by_human",
+  "escalation": {
+    "reason": "conflict",
+    "detail": "battery warranty length and defect threshold"
+  },
+  "human": {
+    "resolution": "It depends on when you bought it. Bought before 1 March 2025: the battery is covered for 12 months (Warranty Policy ZW-2024). Bought on or after 1 March 2025: coverage is 6 months (Circular ZC-2025-01). Please reply with your proof of purchase and we will open the right claim.",
+    "reviewer": "Priya (Tier-2 support)",
+    "at": "2026-12-03T18:44:58"
+  },
+  "trace": [
+    {
+      "agent": "Triage Agent",
+      "action": "classified the message",
+      "at": "2026-12-03T18:44:15",
+      "summary": "issue=warranty, error_code=None, purchase_date=None",
+      "output": {
+        "issue_type": "warranty",
+        "model": "Zephyr S3",
+        "error_code": null,
+        "purchase_date": null,
+        "customer_request": "Check if the battery is still covered by the warranty"
+      }
+    },
+    {
+      "agent": "Troubleshooting Agent",
+      "action": "drafted an answer",
+      "at": "2026-12-03T18:44:39",
+      "summary": "can_answer=True, remedy=none, 8 passages",
+      "feedback": null,
+      "output": {
+        "can_answer": true,
+        "answer": "The warranty coverage for your Zephyr S3 battery depends on when you bought the robot.\n\n1. **If your S3 was purchased before 1 March 2025** \u2013 the battery is covered for **12 months** from the purchase date, and a battery is considered defective only if it holds **less than 80 % of its original capacity**. [[zephyr_faq.md#is-the-battery-covered-under-warranty | \"12 months from purchase\"]] [[zephyr_faq.md#is-the-battery-covered-under-warranty | \"more than 80% of its capacity\"]]\n\n2. **If your S3 was purchased on or after 1 March 2025** \u2013 the warranty was revised to **6 months** from purchase, and a battery is defective only when it retains **less than 70 % of its original capacity**. [[warranty_circular_2025.md#2-revised-battery-coverage | \"reduced from 12 months to 6 months\"]] [[warranty_circular_2025.md#2-revised-battery-coverage | \"70% or more of its original capacity\"]]\n   This circular explicitly **replaces** the earlier 12-month, 80 %-capacity rule for products bought after the effective date. [[warranty_circular_2025.md#1-summary-of-change | \"replaces the battery coverage terms\"]] [[warranty_circular_2025.md#overview | \"Effective date: 1 March 2025\"]]\n\nBecause you haven\u2019t provided the purchase date, we can\u2019t confirm which warranty term applies to your unit.\n\n**If the battery is still within the applicable warranty period**, you can start a warranty claim:\n1. Find your proof of purchase (invoice or receipt) that shows the purchase date. [[zephyr_faq.md#how-do-i-make-a-warranty-claim | \"proof of purchase\"]]\n2. Contact Zephyr Support within **30 days** of discovering the problem. [[zephyr_faq.md#how-do-i-make-a-warranty-claim | \"Contact Zephyr Support within 30 days\"]]\n3. Provide the serial number, a description of the short-run issue, and any photos or video you have. [[warranty_policy_2024.pdf#p2 | \"Provide your proof of purchase\"]]\n4. Support will troubleshoot; if the fault can\u2019t be fixed remotely, they will issue a Return Authorization (RMA) for repair or replacement. [[warranty_policy_2024.pdf#p2 | \"you will receive a return authorization number\"]]\n\nIf you purchased the robot after 1 March 2025 and more than 6 months have passed, the battery would no longer be covered unless you bought the optional Battery Care Plan, which extends coverage to **18 months**. [[warranty_circular_2025.md#4-optional-battery-care-plan | \"extends battery coverage by a further 12 months\"]]\n\nPlease let us know your purchase date (or share the invoice) so we can tell you definitively whether the battery is still under warranty.",
+        "remedy": {
+          "type": "none",
+          "detail": ""
+        },
+        "gaps": [],
+        "conflicts": [
+          {
+            "topic": "battery warranty length and defect threshold",
+            "claims": [
+              "Battery warranty is 12 months from purchase with an 80% capacity threshold. [[zephyr_faq.md#is-the-battery-covered-under-warranty | \"12 months from purchase\"]] [[zephyr_faq.md#is-the-battery-covered-under-warranty | \"more than 80% of its capacity\"]]",
+              "Battery warranty is reduced to 6 months from purchase with a 70% capacity threshold. [[warranty_circular_2025.md#2-revised-battery-coverage | \"reduced from 12 months to 6 months\"]] [[warranty_circular_2025.md#2-revised-battery-coverage | \"70% or more of its original capacity\"]]"
+            ],
+            "deciding_fact": "purchase date"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "Policy Reviewer",
+      "action": "escalate",
+      "at": "2026-12-03T18:44:58",
+      "summary": "missing_citation: Missing citation for the statement that warranty coverage depends on purchase date.; missing_citation: Missing citation for the instruction to start a warranty claim if within applicable period.",
+      "output": {
+        "verdict": "escalate",
+        "issues": [
+          {
+            "type": "missing_citation",
+            "detail": "Missing citation for the statement that warranty coverage depends on purchase date."
+          },
+          {
+            "type": "missing_citation",
+            "detail": "Missing citation for the instruction to start a warranty claim if within applicable period."
+          }
+        ],
+        "guidance": "Add citations to support the statements:\n- For the sentence \"The warranty coverage for your Zephyr S3 battery depends on when you bought the robot.\", cite both zephyr_faq.md#is-the-battery-covered-under-warranty and warranty_circular_2025.md#2-revised-battery-coverage (or the overview page) to show the dependence on purchase date.\n- For the instruction \"If the battery is still within the applicable warranty period, you can start a warranty claim:\", cite warranty_policy_2024.pdf#p2 (claim process) or zephyr_faq.md#how-do-i-make-a-warranty-claim.\nThese citations will resolve the missing_citation warnings.",
+        "conflicts": [
+          {
+            "topic": "battery warranty length and defect threshold",
+            "claims": [
+              "Battery warranty is 12 months from purchase with an 80% capacity threshold. [[zephyr_faq.md#is-the-battery-covered-under-warranty | \"12 months from purchase\"]] [[zephyr_faq.md#is-the-battery-covered-under-warranty | \"more than 80% of its capacity\"]]",
+              "Battery warranty is reduced to 6 months from purchase with a 70% capacity threshold. [[warranty_circular_2025.md#2-revised-battery-coverage | \"reduced from 12 months to 6 months\"]] [[warranty_circular_2025.md#2-revised-battery-coverage | \"70% or more of its original capacity\"]]"
+            ],
+            "deciding_fact": "purchase date"
+          }
+        ],
+        "rule_issues": [],
+        "warnings": [
+          {
+            "type": "missing_citation",
+            "detail": "Sentences without a citation (fine if they are next steps): The warranty coverage for your Zephyr S3 battery depends on when you bought the robot. | Because you haven\u2019t provided the purchase date, we can\u2019t confirm which warranty term applies to your unit. | If the battery is still within the applicable warranty period**, you can start a warranty claim:"
+          }
+        ],
+        "facts": {
+          "today": "2026-12-03",
+          "purchase_date": null,
+          "months_since_purchase": null
+        },
+        "escalation": {
+          "reason": "conflict",
+          "detail": "battery warranty length and defect threshold"
+        }
+      }
+    },
+    {
+      "agent": "Workflow",
+      "action": "escalated to a human",
+      "at": "2026-12-03T18:44:58",
+      "summary": "conflict: battery warranty length and defect threshold"
+    },
+    {
+      "agent": "Human reviewer",
+      "action": "resolved the escalation",
+      "at": "2026-12-03T18:44:58",
+      "summary": "It depends on when you bought it. Bought before 1 March 2025: the battery is covered for 12 months (Warranty Policy ZW-2024). Bought on or after 1 March 2025: coverage is 6 months (Circular ZC-2025-01). Please reply with your proof of purchase and we will open the right claim."
+    }
+  ]
+}

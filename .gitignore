@@ -15,3 +15,7 @@ chroma_db/
 .pytest_cache/
 # Package build metadata
 *.egg-info/
+
+# App runtime data (checkpoints, ticket index)
+storage/
+.venv/

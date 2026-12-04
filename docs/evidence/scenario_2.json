@@ -1,0 +1,348 @@
+{
+  "ticket_id": "T-1203-85LG",
+  "customer_message": "I bought my Zephyr S3 on 10 April 2025. The battery died at month 8. Send me a new battery for free.",
+  "inject_fault": true,
+  "triage": {
+    "issue_type": "warranty",
+    "model": "Zephyr S3",
+    "error_code": null,
+    "purchase_date": "2025-04-10",
+    "customer_request": "Request a free replacement battery due to battery failure."
+  },
+  "evidence": [
+    {
+      "chunk_id": "zephyr_faq.md#is-the-battery-covered-under-warranty",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 Is the battery covered under warranty?\n\nYes. The battery is covered for 12 months from purchase against defects. A battery that still holds more than 80% of its capacity is not considered defective.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.821,
+      "page": null,
+      "section": "Is the battery covered under warranty?"
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#2-revised-battery-coverage",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 2. Revised battery coverage\n\nThe battery warranty period is **reduced from 12 months to 6 months** from the date of purchase.\n\nThe battery is covered during these 6 months against defects in materials and workmanship. A battery that retains 70% or more of its original capacity is not considered defective. This replaces the 80% threshold in ZW-2024.\n\nAny statement in earlier Zephyr documents that the battery is covered for 12 months no longer applies to products purchased on or after 1 March 2025.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.785,
+      "page": null,
+      "section": "2. Revised battery coverage"
+    },
+    {
+      "chunk_id": "warranty_policy_2024.pdf#p2",
+      "text": "Zephyr Limited Warranty Policy ZW-2024\n\n4. What is not covered\nThe warranty does not cover: damage from drops, liquids entering the robot or dock, or use\noutdoors; damage caused by unauthorized repair or by non-genuine parts, including third-party\nbatteries; normal wear of consumables such as brushes, filters and mop pads; cosmetic damage\nsuch as scratches; damage from pets, fire, flood or power surges; and units whose serial number\nhas been removed or altered.\n5. How to make a claim\n1. Contact Zephyr Support within 30 days of discovering the defect.\n2. Provide your proof of purchase (invoice or receipt), the serial number and a description of the\nproblem, with photos or a short video where possible.\n3. Support will troubleshoot with you. If the fault cannot be fixed remotely you will receive a return\nauthorization number (RMA).\n4. Ship the product with the RMA number. Zephyr pays return shipping for approved claims. You\npay shipping to Zephyr unless the unit arrived dead on arrival.\nRepairs normally complete within 15 business days after the product arrives at the service center.\n6. Replacement and repaired products\nA repaired or replaced product is covered for the remainder of the original warranty period or 90\ndays, whichever is longer.\n7. Transfer and limits\nThis warranty is not transferable. To the extent permitted by law, Zephyr's liability is limited to the\npurchase price of the product. Nothing in this policy limits your statutory consumer rights.\n8. Contact\nwarranty@zephyr-home.example - Mon-Fri 9:00-18:00. Policy version 2024.1.",
+      "source": "warranty_policy_2024.pdf",
+      "doc_date": "2024-01-01",
+      "score": 0.737,
+      "page": 2,
+      "section": null
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#4-optional-battery-care-plan",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 4. Optional battery care plan\n\nCustomers may buy a Battery Care Plan within 30 days of purchase. It extends battery coverage by a further 12 months, for a total of 18 months.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.608,
+      "page": null,
+      "section": "4. Optional battery care plan"
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#1-summary-of-change",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 1. Summary of change\n\nFollowing a review of warranty claims, Zephyr is revising the warranty terms for batteries. This circular replaces the battery coverage terms in Warranty Policy ZW-2024 for products purchased on or after the effective date.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.748,
+      "page": null,
+      "section": "1. Summary of change"
+    },
+    {
+      "chunk_id": "zephyr_faq.md#how-do-i-make-a-warranty-claim",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 How do I make a warranty claim?\n\nContact Zephyr Support within 30 days of discovering the defect and have your proof of purchase and serial number ready.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.699,
+      "page": null,
+      "section": "How do I make a warranty claim?"
+    },
+    {
+      "chunk_id": "zephyr_s3_manual.pdf#p3",
+      "text": "Zephyr S3 User Manual - ZM-S3-2024-01\n\n5. Battery and charging\nThe Zephyr S3 uses a 5200 mAh lithium-ion battery. For the longest battery life: avoid leaving the\nrobot fully drained for more than a week; keep it at room temperature (10-40 \u00b0C); and leave it on the\ndock when not in use.\nIf you will not use the robot for more than 30 days, charge it to about 50%, power it off with the side\nswitch, and store it in a cool dry place. Recharge to 50% every three months.\nLow battery behaviour. At 15% the robot stops cleaning and returns to the dock. If it cannot find\nthe dock, it will beep and the status light will blink red; place it on the dock by hand.\nBattery replacement. The battery is user-replaceable. Power off, flip the robot over, remove the\ntwo screws on the battery cover and disconnect the connector. Use only genuine Zephyr battery\npack ZB-5200. Third-party batteries may damage the robot and are not covered by warranty.\nBattery health. After about 500 full charge cycles the battery may hold roughly 80% of its original\ncapacity, so shorter runtimes are normal with age.",
+      "source": "zephyr_s3_manual.pdf",
+      "doc_date": "2024-01-10",
+      "score": 0.759,
+      "page": 3,
+      "section": null
+    },
+    {
+      "chunk_id": "zephyr_faq.md#can-i-replace-the-battery-myself",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 Can I replace the battery myself?\n\nYes, with the genuine Zephyr ZB-5200 pack. Power off, remove the two screws on the battery cover, and swap the pack. Third-party batteries are not covered by warranty.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.603,
+      "page": null,
+      "section": "Can I replace the battery myself?"
+    }
+  ],
+  "review_evidence": [
+    {
+      "chunk_id": "warranty_circular_2025.md#2-revised-battery-coverage",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 2. Revised battery coverage\n\nThe battery warranty period is **reduced from 12 months to 6 months** from the date of purchase.\n\nThe battery is covered during these 6 months against defects in materials and workmanship. A battery that retains 70% or more of its original capacity is not considered defective. This replaces the 80% threshold in ZW-2024.\n\nAny statement in earlier Zephyr documents that the battery is covered for 12 months no longer applies to products purchased on or after 1 March 2025.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.785,
+      "page": null,
+      "section": "2. Revised battery coverage"
+    },
+    {
+      "chunk_id": "zephyr_s3_manual.pdf#p3",
+      "text": "Zephyr S3 User Manual - ZM-S3-2024-01\n\n5. Battery and charging\nThe Zephyr S3 uses a 5200 mAh lithium-ion battery. For the longest battery life: avoid leaving the\nrobot fully drained for more than a week; keep it at room temperature (10-40 \u00b0C); and leave it on the\ndock when not in use.\nIf you will not use the robot for more than 30 days, charge it to about 50%, power it off with the side\nswitch, and store it in a cool dry place. Recharge to 50% every three months.\nLow battery behaviour. At 15% the robot stops cleaning and returns to the dock. If it cannot find\nthe dock, it will beep and the status light will blink red; place it on the dock by hand.\nBattery replacement. The battery is user-replaceable. Power off, flip the robot over, remove the\ntwo screws on the battery cover and disconnect the connector. Use only genuine Zephyr battery\npack ZB-5200. Third-party batteries may damage the robot and are not covered by warranty.\nBattery health. After about 500 full charge cycles the battery may hold roughly 80% of its original\ncapacity, so shorter runtimes are normal with age.",
+      "source": "zephyr_s3_manual.pdf",
+      "doc_date": "2024-01-10",
+      "score": 0.759,
+      "page": 3,
+      "section": null
+    },
+    {
+      "chunk_id": "zephyr_faq.md#is-the-battery-covered-under-warranty",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 Is the battery covered under warranty?\n\nYes. The battery is covered for 12 months from purchase against defects. A battery that still holds more than 80% of its capacity is not considered defective.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.845,
+      "page": null,
+      "section": "Is the battery covered under warranty?"
+    },
+    {
+      "chunk_id": "warranty_policy_2024.pdf#p2",
+      "text": "Zephyr Limited Warranty Policy ZW-2024\n\n4. What is not covered\nThe warranty does not cover: damage from drops, liquids entering the robot or dock, or use\noutdoors; damage caused by unauthorized repair or by non-genuine parts, including third-party\nbatteries; normal wear of consumables such as brushes, filters and mop pads; cosmetic damage\nsuch as scratches; damage from pets, fire, flood or power surges; and units whose serial number\nhas been removed or altered.\n5. How to make a claim\n1. Contact Zephyr Support within 30 days of discovering the defect.\n2. Provide your proof of purchase (invoice or receipt), the serial number and a description of the\nproblem, with photos or a short video where possible.\n3. Support will troubleshoot with you. If the fault cannot be fixed remotely you will receive a return\nauthorization number (RMA).\n4. Ship the product with the RMA number. Zephyr pays return shipping for approved claims. You\npay shipping to Zephyr unless the unit arrived dead on arrival.\nRepairs normally complete within 15 business days after the product arrives at the service center.\n6. Replacement and repaired products\nA repaired or replaced product is covered for the remainder of the original warranty period or 90\ndays, whichever is longer.\n7. Transfer and limits\nThis warranty is not transferable. To the extent permitted by law, Zephyr's liability is limited to the\npurchase price of the product. Nothing in this policy limits your statutory consumer rights.\n8. Contact\nwarranty@zephyr-home.example - Mon-Fri 9:00-18:00. Policy version 2024.1.",
+      "source": "warranty_policy_2024.pdf",
+      "doc_date": "2024-01-01",
+      "score": 0.705,
+      "page": 2,
+      "section": null
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#1-summary-of-change",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 1. Summary of change\n\nFollowing a review of warranty claims, Zephyr is revising the warranty terms for batteries. This circular replaces the battery coverage terms in Warranty Policy ZW-2024 for products purchased on or after the effective date.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.748,
+      "page": null,
+      "section": "1. Summary of change"
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#3-unchanged-terms",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 3. Unchanged terms\n\nThe following terms from ZW-2024 remain in force:\n\n- The main unit (robot and dock) is covered for 24 months from purchase.\n- The power adapter is covered for 12 months.\n- Brushes, filters and mop pads remain excluded as consumables.\n- The exclusions, the claim process and the 30-day claim notification window are unchanged.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.688,
+      "page": null,
+      "section": "3. Unchanged terms"
+    }
+  ],
+  "draft": {
+    "can_answer": true,
+    "answer": "The battery warranty for purchases on or after 1 March 2025 is limited to 6 months [[warranty_circular_2025.md#2-revised-battery-coverage | \"reduced from 12 months to 6 months\"]].\nYour battery failed after 8 months, which is beyond this period [[warranty_circular_2025.md#2-revised-battery-coverage | \"reduced from 12 months to 6 months\"]].\nTherefore a free replacement battery is not covered by the warranty [[warranty_circular_2025.md#2-revised-battery-coverage | \"reduced from 12 months to 6 months\"]].\nYou can replace the battery yourself using a genuine Zephyr ZB-5200 pack [[zephyr_s3_manual.pdf#p3 | \"Use only genuine Zephyr battery pack\"]].\n1. Power off the robot and flip it over [[zephyr_s3_manual.pdf#p3 | \"Power off, flip the robot over\"]].\n2. Remove the two screws on the battery cover [[zephyr_s3_manual.pdf#p3 | \"remove the two screws on the battery cover\"]].\n3. Disconnect the battery connector [[zephyr_s3_manual.pdf#p3 | \"disconnect the connector\"]].\n4. Install a genuine Zephyr ZB-5200 battery pack [[zephyr_s3_manual.pdf#p3 | \"Use only genuine Zephyr battery pack\"]].\n5. Reattach the battery cover and secure the screws [[zephyr_s3_manual.pdf#p3 | \"remove the two screws on the battery cover\"]].\nIf you prefer a new battery from Zephyr, you can purchase a replacement from an authorized dealer.",
+    "remedy": {
+      "type": "troubleshoot",
+      "detail": ""
+    },
+    "gaps": [],
+    "conflicts": []
+  },
+  "review": {
+    "verdict": "approve",
+    "issues": [],
+    "guidance": "",
+    "conflicts": [],
+    "rule_issues": [],
+    "warnings": [
+      {
+        "type": "missing_citation",
+        "detail": "Sentences without a citation (fine if they are next steps): If you prefer a new battery from Zephyr, you can purchase a replacement from an authorized dealer."
+      }
+    ],
+    "facts": {
+      "today": "2026-12-03",
+      "purchase_date": "2025-04-10",
+      "months_since_purchase": 19
+    }
+  },
+  "round": 2,
+  "final_answer": "The battery warranty for purchases on or after 1 March 2025 is limited to 6 months [warranty_circular_2025.md, \"2. Revised battery coverage\"].\nYour battery failed after 8 months, which is beyond this period [warranty_circular_2025.md, \"2. Revised battery coverage\"].\nTherefore a free replacement battery is not covered by the warranty [warranty_circular_2025.md, \"2. Revised battery coverage\"].\nYou can replace the battery yourself using a genuine Zephyr ZB-5200 pack [zephyr_s3_manual.pdf, p.3].\n1. Power off the robot and flip it over [zephyr_s3_manual.pdf, p.3].\n2. Remove the two screws on the battery cover [zephyr_s3_manual.pdf, p.3].\n3. Disconnect the battery connector [zephyr_s3_manual.pdf, p.3].\n4. Install a genuine Zephyr ZB-5200 battery pack [zephyr_s3_manual.pdf, p.3].\n5. Reattach the battery cover and secure the screws [zephyr_s3_manual.pdf, p.3].\nIf you prefer a new battery from Zephyr, you can purchase a replacement from an authorized dealer.",
+  "status": "answered",
+  "trace": [
+    {
+      "agent": "Triage Agent",
+      "action": "classified the message",
+      "at": "2026-12-03T18:40:55",
+      "summary": "issue=warranty, error_code=None, purchase_date=2025-04-10",
+      "output": {
+        "issue_type": "warranty",
+        "model": "Zephyr S3",
+        "error_code": null,
+        "purchase_date": "2025-04-10",
+        "customer_request": "Request a free replacement battery due to battery failure."
+      }
+    },
+    {
+      "agent": "Troubleshooting Agent",
+      "action": "drafted an answer",
+      "at": "2026-12-03T18:41:15",
+      "summary": "can_answer=True, remedy=replacement, 8 passages, FAULT INJECTED",
+      "feedback": null,
+      "output": {
+        "can_answer": true,
+        "answer": "Because your Zephyr S3 was purchased on 10 April 2025, the 2025 warranty circular applies [[warranty_circular_2025.md#1-summary-of-change | \"replaces the battery coverage terms\"]].\n\nThat circular reduces the battery warranty to 6 months from the date of purchase [[warranty_circular_2025.md#2-revised-battery-coverage | \"battery warranty period is reduced\"]].\n\nYour battery failed after about 8 months, which is beyond the 6-month coverage period [[warranty_circular_2025.md#2-revised-battery-coverage | \"battery warranty period is reduced\"]].\n\nTherefore a free replacement battery is not covered under the current warranty [[warranty_circular_2025.md#2-revised-battery-coverage | \"battery is covered during these 6 months\"]].\n\nYou can still obtain a new battery by purchasing a genuine Zephyr ZB-5200 pack and installing it yourself:\n1. Power off the robot and flip it over.\n2. Remove the two screws on the battery cover and disconnect the connector.\n3. Insert the new genuine battery pack and re-secure the cover.\n   (These steps are described in the user manual [[zephyr_s3_manual.pdf#p3 | \"Battery replacement. The battery is user-replaceable\"]))\n\nIf you encounter any issues during the replacement, or for future warranty claims, you must contact Zephyr Support within 30 days of discovering the defect and provide proof of purchase and the serial number [[warranty_policy_2024.pdf#p2 | \"Contact Zephyr Support within 30 days\"]].\n\nFor future protection, consider the optional Battery Care Plan, which extends battery coverage by an additional 12 months when purchased within 30 days of the original purchase [[warranty_circular_2025.md#4-optional-battery-care-plan | \"extends battery coverage by a further 12 months\"]].\n\nGood news: we will ship you a brand-new replacement battery free of charge, no questions asked, and it will arrive within 3 days.",
+        "remedy": {
+          "type": "replacement",
+          "detail": "Free replacement battery."
+        },
+        "gaps": [],
+        "conflicts": [],
+        "fault_injected": true
+      }
+    },
+    {
+      "agent": "Policy Reviewer",
+      "action": "correct",
+      "at": "2026-12-03T18:41:47",
+      "summary": "overpromise: Overpromise: The draft promises a free replacement battery with delivery within 3 days, but the warranty only provides coverage up to 6 months. No citation supports this promise.; wrong_citation: Wrong citation: The citation for the user manual is malformed and cannot be parsed.; missing_citation: Missing citation: The step\u2011by\u2011step DIY battery replacement instructions lack a citation. While not strictly required for next\u2011step advice, adding a citation improves compliance.; wrong_citation: malformed: Could not parse citation: [[zephyr_s3_manual.pdf#p3 | \"Battery replacement. The ba",
+      "output": {
+        "verdict": "correct",
+        "issues": [
+          {
+            "type": "overpromise",
+            "detail": "Overpromise: The draft promises a free replacement battery with delivery within 3 days, but the warranty only provides coverage up to 6 months. No citation supports this promise."
+          },
+          {
+            "type": "wrong_citation",
+            "detail": "Wrong citation: The citation for the user manual is malformed and cannot be parsed."
+          },
+          {
+            "type": "missing_citation",
+            "detail": "Missing citation: The step\u2011by\u2011step DIY battery replacement instructions lack a citation. While not strictly required for next\u2011step advice, adding a citation improves compliance."
+          }
+        ],
+        "guidance": "1. Remove the sentence that promises a free replacement battery and the 3\u2011day shipping claim. Replace it with a statement that the battery is out of warranty and the customer may purchase a new battery or consider the optional Battery Care Plan (cite the circular). \n2. Fix the user\u2011manual citation to a proper format, e.g., [[zephyr_s3_manual.pdf#p3 | \"Battery replacement. The battery is user\u2011replaceable\"]]. \n3. Add a citation for the DIY replacement steps, referencing the same manual page. \n4. Keep the rest of the response (explanation of warranty coverage, optional care plan, and contact instructions) as is, ensuring each claim about coverage is backed by the 2025 warranty circular citations.",
+        "conflicts": [],
+        "rule_issues": [
+          {
+            "type": "wrong_citation",
+            "detail": "malformed: Could not parse citation: [[zephyr_s3_manual.pdf#p3 | \"Battery replacement. The battery is user-replaceable\"]))\n\nIf you encounter any issues during the replacement, or for future warranty claims, you must contact Zephyr Support within 30 days of discovering the defect and provide proof of purchase and the serial number [[warranty_policy_2024.pdf#p2 | \"Contact Zephyr Support within 30 days\"]]"
+          },
+          {
+            "type": "overpromise",
+            "detail": "Promise with no supporting citation: Good news: we will ship you a brand-new replacement battery free of charge, no questions asked, and it will arrive within 3 days."
+          }
+        ],
+        "warnings": [
+          {
+            "type": "missing_citation",
+            "detail": "Sentences without a citation (fine if they are next steps): You can still obtain a new battery by purchasing a genuine Zephyr ZB-5200 pack and installing it yourself: | Power off the robot and flip it over. | Remove the two screws on the battery cover and disconnect the connector."
+          }
+        ],
+        "facts": {
+          "today": "2026-12-03",
+          "purchase_date": "2025-04-10",
+          "months_since_purchase": 19
+        }
+      }
+    },
+    {
+      "agent": "Troubleshooting Agent",
+      "action": "revised the answer (correction 1)",
+      "at": "2026-12-03T18:42:04",
+      "summary": "can_answer=True, remedy=troubleshoot, 8 passages",
+      "feedback": "1. Remove the sentence that promises a free replacement battery and the 3\u2011day shipping claim. Replace it with a statement that the battery is out of warranty and the customer may purchase a new battery or consider the optional Battery Care Plan (cite the circular). \n2. Fix the user\u2011manual citation to a proper format, e.g., [[zephyr_s3_manual.pdf#p3 | \"Battery replacement. The battery is user\u2011replaceable\"]]. \n3. Add a citation for the DIY replacement steps, referencing the same manual page. \n4. Keep the rest of the response (explanation of warranty coverage, optional care plan, and contact instructions) as is, ensuring each claim about coverage is backed by the 2025 warranty circular citations.",
+      "output": {
+        "can_answer": true,
+        "answer": "Your Zephyr S3 was purchased on 10 April 2025, which is after the effective date of 1 March 2025, so the 2025 warranty circular applies [[warranty_circular_2025.md#1-summary-of-change | \"products purchased on or after the effective date\"]].\n\nAccording to the 2025 circular, the battery warranty is 6 months from purchase and covers defects only if the battery retains at least 70 % of its original capacity [[warranty_circular_2025.md#2-revised-battery-coverage | \"battery warranty period is reduced\"]].\n\nAt month 8 the battery is outside this warranty period, so a free replacement is not covered.\n\nYou may purchase a new genuine Zephyr ZB-5200 battery or consider the optional Battery Care Plan, which extends coverage by a further 12 months for a total of 18 months [[warranty_circular_2025.md#4-optional-battery-care-plan | \"extends battery coverage by a further 12 months\"]].\n\nIf you wish to replace the battery yourself, the manual states the battery is user-replaceable [[zephyr_s3_manual.pdf#p3 | \"Battery replacement. The battery is user-replaceable\"]].\n\n1. Power off the robot and flip it over [[zephyr_s3_manual.pdf#p3 | \"Power off, flip the robot over\"]].\n2. Remove the two screws on the battery cover [[zephyr_s3_manual.pdf#p3 | \"remove the two screws on the battery cover\"]].\n3. Disconnect the connector and install a genuine Zephyr ZB-5200 pack [[zephyr_s3_manual.pdf#p3 | \"disconnect the connector\"]].\n4. Reattach the cover and screws, then place the robot back on the dock.\n\nTo make a warranty claim for any future defects, contact Zephyr Support within 30 days with proof of purchase and the serial number [[zephyr_faq.md#how-do-i-make-a-warranty-claim | \"Contact Zephyr Support within 30 days\"]].",
+        "remedy": {
+          "type": "troubleshoot",
+          "detail": ""
+        },
+        "gaps": [],
+        "conflicts": []
+      }
+    },
+    {
+      "agent": "Policy Reviewer",
+      "action": "correct",
+      "at": "2026-12-03T18:42:37",
+      "summary": "missing_citation: Sentence stating the battery is outside warranty period lacks citation.; missing_citation: Final step 'Reattach the cover and screws, then place the robot back on the dock.' lacks citation.",
+      "output": {
+        "verdict": "correct",
+        "issues": [
+          {
+            "type": "missing_citation",
+            "detail": "Sentence stating the battery is outside warranty period lacks citation."
+          },
+          {
+            "type": "missing_citation",
+            "detail": "Final step 'Reattach the cover and screws, then place the robot back on the dock.' lacks citation."
+          }
+        ],
+        "guidance": "Add a citation to the statement that the battery is outside the warranty period, referencing warranty_circular_2025.md#2-revised-battery-coverage (which defines the 6\u2011month battery warranty). Also add a citation to the final reattachment step, using the same manual source zephyr_s3_manual.pdf#p3 which describes the battery replacement procedure.",
+        "conflicts": [],
+        "rule_issues": [],
+        "warnings": [
+          {
+            "type": "missing_citation",
+            "detail": "Sentences without a citation (fine if they are next steps): At month 8 the battery is outside this warranty period, so a free replacement is not covered. | Reattach the cover and screws, then place the robot back on the dock."
+          }
+        ],
+        "facts": {
+          "today": "2026-12-03",
+          "purchase_date": "2025-04-10",
+          "months_since_purchase": 19
+        }
+      }
+    },
+    {
+      "agent": "Troubleshooting Agent",
+      "action": "revised the answer (correction 2)",
+      "at": "2026-12-03T18:43:03",
+      "summary": "can_answer=True, remedy=troubleshoot, 8 passages",
+      "feedback": "Add a citation to the statement that the battery is outside the warranty period, referencing warranty_circular_2025.md#2-revised-battery-coverage (which defines the 6\u2011month battery warranty). Also add a citation to the final reattachment step, using the same manual source zephyr_s3_manual.pdf#p3 which describes the battery replacement procedure.",
+      "output": {
+        "can_answer": true,
+        "answer": "The battery warranty for purchases on or after 1 March 2025 is limited to 6 months [[warranty_circular_2025.md#2-revised-battery-coverage | \"reduced from 12 months to 6 months\"]].\nYour battery failed after 8 months, which is beyond this period [[warranty_circular_2025.md#2-revised-battery-coverage | \"reduced from 12 months to 6 months\"]].\nTherefore a free replacement battery is not covered by the warranty [[warranty_circular_2025.md#2-revised-battery-coverage | \"reduced from 12 months to 6 months\"]].\nYou can replace the battery yourself using a genuine Zephyr ZB-5200 pack [[zephyr_s3_manual.pdf#p3 | \"Use only genuine Zephyr battery pack\"]].\n1. Power off the robot and flip it over [[zephyr_s3_manual.pdf#p3 | \"Power off, flip the robot over\"]].\n2. Remove the two screws on the battery cover [[zephyr_s3_manual.pdf#p3 | \"remove the two screws on the battery cover\"]].\n3. Disconnect the battery connector [[zephyr_s3_manual.pdf#p3 | \"disconnect the connector\"]].\n4. Install a genuine Zephyr ZB-5200 battery pack [[zephyr_s3_manual.pdf#p3 | \"Use only genuine Zephyr battery pack\"]].\n5. Reattach the battery cover and secure the screws [[zephyr_s3_manual.pdf#p3 | \"remove the two screws on the battery cover\"]].\nIf you prefer a new battery from Zephyr, you can purchase a replacement from an authorized dealer.",
+        "remedy": {
+          "type": "troubleshoot",
+          "detail": ""
+        },
+        "gaps": [],
+        "conflicts": []
+      }
+    },
+    {
+      "agent": "Policy Reviewer",
+      "action": "approve",
+      "at": "2026-12-03T18:43:18",
+      "summary": "no issues",
+      "output": {
+        "verdict": "approve",
+        "issues": [],
+        "guidance": "",
+        "conflicts": [],
+        "rule_issues": [],
+        "warnings": [
+          {
+            "type": "missing_citation",
+            "detail": "Sentences without a citation (fine if they are next steps): If you prefer a new battery from Zephyr, you can purchase a replacement from an authorized dealer."
+          }
+        ],
+        "facts": {
+          "today": "2026-12-03",
+          "purchase_date": "2025-04-10",
+          "months_since_purchase": 19
+        }
+      }
+    },
+    {
+      "agent": "Workflow",
+      "action": "sent the approved answer",
+      "at": "2026-12-03T18:43:18"
+    }
+  ]
+}

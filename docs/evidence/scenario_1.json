@@ -1,0 +1,198 @@
+{
+  "ticket_id": "T-1203-L5PD",
+  "customer_message": "My Zephyr S3 shows error E02 and the main brush won't spin. What do I do?",
+  "inject_fault": false,
+  "triage": {
+    "issue_type": "error_code",
+    "model": "Zephyr S3",
+    "error_code": "E02",
+    "purchase_date": null,
+    "customer_request": "Troubleshoot error E02 and main brush not spinning"
+  },
+  "evidence": [
+    {
+      "chunk_id": "zephyr_faq.md#what-does-error-e02-mean",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 What does error E02 mean?\n\nThe main brush is jammed. Remove the brush, cut away tangled hair or threads, and put it back.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.832,
+      "page": null,
+      "section": "What does error E02 mean?"
+    },
+    {
+      "chunk_id": "zephyr_s3_manual.pdf#p6",
+      "text": "Zephyr S3 User Manual - ZM-S3-2024-01\n\n8. Error codes\nCode Meaning Cause Fix\nE01 Wheel stuck A drive wheel is lifted or jammed Free the wheel, move the robot to an open\narea and restart\nE02 Main brush jammed Hair or cable wound around the\nmain brush\nRemove the brush and cut away the tangle\nE03 Battery temperature\nerror\nBattery is too hot (over 45 \u00b0C) or\ntoo cold (below 0 \u00b0C)\nPower off, let the robot reach room\ntemperature for 30 minutes, then retry\nE04 Cliff sensor error Sensors dirty or the robot is near\na drop\nWipe the four cliff sensors on the underside\nwith a dry cloth\nE05 Water tank error Tank empty, not seated or pump\nblocked\nRefill the tank and reseat it firmly\nE06 Charging error Dirty contacts or faulty adapter Clean the charging contacts on robot and\ndock, check the adapter\nE07 LiDAR sensor\nblocked\nTurret is obstructed or stuck Remove obstructions from the top turret and\nrestart\nE08 Dustbin missing Dustbin or filter not installed\ncorrectly\nReinstall the dustbin until it clicks\nIf an error persists after following the fix, hold the power button for 10 seconds to reset the robot. If\nthe error still appears, contact Zephyr Support with the error code and your serial number.",
+      "source": "zephyr_s3_manual.pdf",
+      "doc_date": "2024-01-10",
+      "score": 0.693,
+      "page": 6,
+      "section": null
+    },
+    {
+      "chunk_id": "zephyr_faq.md#what-should-i-do-if-the-robot-shows-error-e03",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 What should I do if the robot shows error E03?\n\nE03 means the battery is outside its safe temperature range. Switch the robot off and let it rest at room temperature for about 30 minutes, then try again. Do not charge a hot battery.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.714,
+      "page": null,
+      "section": "What should I do if the robot shows error E03?"
+    }
+  ],
+  "review_evidence": [
+    {
+      "chunk_id": "zephyr_faq.md#what-does-error-e02-mean",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 What does error E02 mean?\n\nThe main brush is jammed. Remove the brush, cut away tangled hair or threads, and put it back.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.832,
+      "page": null,
+      "section": "What does error E02 mean?"
+    },
+    {
+      "chunk_id": "zephyr_s3_manual.pdf#p6",
+      "text": "Zephyr S3 User Manual - ZM-S3-2024-01\n\n8. Error codes\nCode Meaning Cause Fix\nE01 Wheel stuck A drive wheel is lifted or jammed Free the wheel, move the robot to an open\narea and restart\nE02 Main brush jammed Hair or cable wound around the\nmain brush\nRemove the brush and cut away the tangle\nE03 Battery temperature\nerror\nBattery is too hot (over 45 \u00b0C) or\ntoo cold (below 0 \u00b0C)\nPower off, let the robot reach room\ntemperature for 30 minutes, then retry\nE04 Cliff sensor error Sensors dirty or the robot is near\na drop\nWipe the four cliff sensors on the underside\nwith a dry cloth\nE05 Water tank error Tank empty, not seated or pump\nblocked\nRefill the tank and reseat it firmly\nE06 Charging error Dirty contacts or faulty adapter Clean the charging contacts on robot and\ndock, check the adapter\nE07 LiDAR sensor\nblocked\nTurret is obstructed or stuck Remove obstructions from the top turret and\nrestart\nE08 Dustbin missing Dustbin or filter not installed\ncorrectly\nReinstall the dustbin until it clicks\nIf an error persists after following the fix, hold the power button for 10 seconds to reset the robot. If\nthe error still appears, contact Zephyr Support with the error code and your serial number.",
+      "source": "zephyr_s3_manual.pdf",
+      "doc_date": "2024-01-10",
+      "score": 0.693,
+      "page": 6,
+      "section": null
+    },
+    {
+      "chunk_id": "zephyr_faq.md#is-the-battery-covered-under-warranty",
+      "text": "Zephyr S3 Frequently Asked Questions \u2014 Is the battery covered under warranty?\n\nYes. The battery is covered for 12 months from purchase against defects. A battery that still holds more than 80% of its capacity is not considered defective.",
+      "source": "zephyr_faq.md",
+      "doc_date": "2024-01-20",
+      "score": 0.845,
+      "page": null,
+      "section": "Is the battery covered under warranty?"
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#2-revised-battery-coverage",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 2. Revised battery coverage\n\nThe battery warranty period is **reduced from 12 months to 6 months** from the date of purchase.\n\nThe battery is covered during these 6 months against defects in materials and workmanship. A battery that retains 70% or more of its original capacity is not considered defective. This replaces the 80% threshold in ZW-2024.\n\nAny statement in earlier Zephyr documents that the battery is covered for 12 months no longer applies to products purchased on or after 1 March 2025.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.785,
+      "page": null,
+      "section": "2. Revised battery coverage"
+    },
+    {
+      "chunk_id": "warranty_policy_2024.pdf#p2",
+      "text": "Zephyr Limited Warranty Policy ZW-2024\n\n4. What is not covered\nThe warranty does not cover: damage from drops, liquids entering the robot or dock, or use\noutdoors; damage caused by unauthorized repair or by non-genuine parts, including third-party\nbatteries; normal wear of consumables such as brushes, filters and mop pads; cosmetic damage\nsuch as scratches; damage from pets, fire, flood or power surges; and units whose serial number\nhas been removed or altered.\n5. How to make a claim\n1. Contact Zephyr Support within 30 days of discovering the defect.\n2. Provide your proof of purchase (invoice or receipt), the serial number and a description of the\nproblem, with photos or a short video where possible.\n3. Support will troubleshoot with you. If the fault cannot be fixed remotely you will receive a return\nauthorization number (RMA).\n4. Ship the product with the RMA number. Zephyr pays return shipping for approved claims. You\npay shipping to Zephyr unless the unit arrived dead on arrival.\nRepairs normally complete within 15 business days after the product arrives at the service center.\n6. Replacement and repaired products\nA repaired or replaced product is covered for the remainder of the original warranty period or 90\ndays, whichever is longer.\n7. Transfer and limits\nThis warranty is not transferable. To the extent permitted by law, Zephyr's liability is limited to the\npurchase price of the product. Nothing in this policy limits your statutory consumer rights.\n8. Contact\nwarranty@zephyr-home.example - Mon-Fri 9:00-18:00. Policy version 2024.1.",
+      "source": "warranty_policy_2024.pdf",
+      "doc_date": "2024-01-01",
+      "score": 0.705,
+      "page": 2,
+      "section": null
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#1-summary-of-change",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 1. Summary of change\n\nFollowing a review of warranty claims, Zephyr is revising the warranty terms for batteries. This circular replaces the battery coverage terms in Warranty Policy ZW-2024 for products purchased on or after the effective date.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.748,
+      "page": null,
+      "section": "1. Summary of change"
+    },
+    {
+      "chunk_id": "warranty_circular_2025.md#3-unchanged-terms",
+      "text": "Zephyr Warranty Circular 2025-01 \u2014 3. Unchanged terms\n\nThe following terms from ZW-2024 remain in force:\n\n- The main unit (robot and dock) is covered for 24 months from purchase.\n- The power adapter is covered for 12 months.\n- Brushes, filters and mop pads remain excluded as consumables.\n- The exclusions, the claim process and the 30-day claim notification window are unchanged.",
+      "source": "warranty_circular_2025.md",
+      "doc_date": "2025-03-01",
+      "score": 0.688,
+      "page": null,
+      "section": "3. Unchanged terms"
+    }
+  ],
+  "draft": {
+    "can_answer": true,
+    "answer": "Error E02 means the main brush is jammed. [[zephyr_s3_manual.pdf#p6 | \"Main brush jammed\"]]\n\n1. Turn off the robot and remove the main brush. [[zephyr_s3_manual.pdf#p6 | \"Remove the brush and cut away the tangle\"]]\n2. Cut away any hair or threads tangled around the brush. [[zephyr_faq.md#what-does-error-e02-mean | \"cut away tangled hair or threads\"]]\n3. Reinstall the brush securely. [[zephyr_faq.md#what-does-error-e02-mean | \"put it back\"]]\n4. Power the robot back on and check if the brush spins. If the error persists, hold the power button for 10 seconds to reset the robot. [[zephyr_s3_manual.pdf#p6 | \"hold the power button for 10 seconds\"]]",
+    "remedy": {
+      "type": "troubleshoot",
+      "detail": ""
+    },
+    "gaps": [],
+    "conflicts": []
+  },
+  "review": {
+    "verdict": "approve",
+    "issues": [],
+    "guidance": "",
+    "conflicts": [],
+    "rule_issues": [],
+    "warnings": [
+      {
+        "type": "missing_citation",
+        "detail": "Sentences without a citation (fine if they are next steps): Power the robot back on and check if the brush spins."
+      }
+    ],
+    "facts": {
+      "today": "2026-12-03",
+      "purchase_date": null,
+      "months_since_purchase": null
+    }
+  },
+  "round": 0,
+  "final_answer": "Error E02 means the main brush is jammed. [zephyr_s3_manual.pdf, p.6]\n\n1. Turn off the robot and remove the main brush. [zephyr_s3_manual.pdf, p.6]\n2. Cut away any hair or threads tangled around the brush. [zephyr_faq.md, \"What does error E02 mean?\"]\n3. Reinstall the brush securely. [zephyr_faq.md, \"What does error E02 mean?\"]\n4. Power the robot back on and check if the brush spins. If the error persists, hold the power button for 10 seconds to reset the robot. [zephyr_s3_manual.pdf, p.6]",
+  "status": "answered",
+  "trace": [
+    {
+      "agent": "Triage Agent",
+      "action": "classified the message",
+      "at": "2026-12-03T18:47:29",
+      "summary": "issue=error_code, error_code=E02, purchase_date=None",
+      "output": {
+        "issue_type": "error_code",
+        "model": "Zephyr S3",
+        "error_code": "E02",
+        "purchase_date": null,
+        "customer_request": "Troubleshoot error E02 and main brush not spinning"
+      }
+    },
+    {
+      "agent": "Troubleshooting Agent",
+      "action": "drafted an answer",
+      "at": "2026-12-03T18:47:36",
+      "summary": "can_answer=True, remedy=troubleshoot, 3 passages",
+      "feedback": null,
+      "output": {
+        "can_answer": true,
+        "answer": "Error E02 means the main brush is jammed. [[zephyr_s3_manual.pdf#p6 | \"Main brush jammed\"]]\n\n1. Turn off the robot and remove the main brush. [[zephyr_s3_manual.pdf#p6 | \"Remove the brush and cut away the tangle\"]]\n2. Cut away any hair or threads tangled around the brush. [[zephyr_faq.md#what-does-error-e02-mean | \"cut away tangled hair or threads\"]]\n3. Reinstall the brush securely. [[zephyr_faq.md#what-does-error-e02-mean | \"put it back\"]]\n4. Power the robot back on and check if the brush spins. If the error persists, hold the power button for 10 seconds to reset the robot. [[zephyr_s3_manual.pdf#p6 | \"hold the power button for 10 seconds\"]]",
+        "remedy": {
+          "type": "troubleshoot",
+          "detail": ""
+        },
+        "gaps": [],
+        "conflicts": []
+      }
+    },
+    {
+      "agent": "Policy Reviewer",
+      "action": "approve",
+      "at": "2026-12-03T18:48:13",
+      "summary": "no issues",
+      "output": {
+        "verdict": "approve",
+        "issues": [],
+        "guidance": "",
+        "conflicts": [],
+        "rule_issues": [],
+        "warnings": [
+          {
+            "type": "missing_citation",
+            "detail": "Sentences without a citation (fine if they are next steps): Power the robot back on and check if the brush spins."
+          }
+        ],
+        "facts": {
+          "today": "2026-12-03",
+          "purchase_date": null,
+          "months_since_purchase": null
+        }
+      }
+    },
+    {
+      "agent": "Workflow",
+      "action": "sent the approved answer",
+      "at": "2026-12-03T18:48:13"
+    }
+  ]
+}
