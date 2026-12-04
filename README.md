@@ -58,10 +58,22 @@ Then open http://localhost:8501.
 
 ## Demo
 
-`python scripts/run_demo.py` runs five example cases. It saves the results to `docs/evidence/`, along with screenshots of:
-- a corrected answer
-- an escalation
-- a human resolution
+`python scripts/run_demo.py` runs five example cases and saves the results to `docs/evidence/`.
+
+**Reviewer corrects an unsupported free-replacement promise**
+![correction](docs/evidence/ui_scenario2_correction.png)
+
+**Documents conflict and no purchase date is given, so the case is escalated**
+![conflict](docs/evidence/ui_scenario4_conflict_escalation.png)
+
+**No documented fix for error E09: escalated, then resolved by a human**
+![queue](docs/evidence/ui_escalation_queue.png)
+![resolved](docs/evidence/ui_scenario3_resolved_by_human.png)
+
+## Known limitations
+
+- Warranty policy page 1 covers three topics on one page, so it ranks low for some questions, such as which battery capacity counts as defective. Splitting PDF pages by section would fix this. A test records it as an expected failure.
+- The free Groq tier limits how many requests can run per minute and per day.
 
 ## Tests
 
